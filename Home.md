@@ -2,4 +2,4 @@
 
 And lulz.
 
-[Some Page]
+[[Some Page]]
